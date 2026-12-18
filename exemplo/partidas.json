@@ -1,0 +1,10 @@
+{
+  "board_size": 19,
+  "black_stones": 142,
+  "white_stones": 138,
+  "komi": 6.5,
+  "games": 24,
+  "wins": 14,
+  "my_rating": 1520,
+  "opp_rating": 1580
+}
